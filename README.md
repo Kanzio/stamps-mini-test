@@ -44,6 +44,9 @@ python3 task1_foobar.py
 Bar, Foo, 98, Foo, Bar, 94, Foo, 92, 91, FooBar, 88, Foo, 86, Bar, Foo, 82, Foo, Bar, Foo, 77, 76, FooBar, 74, Foo, Bar, Foo, 68, Foo, Bar, 64, Foo, 62, FooBar, 58, Foo, 56, Bar, Foo, 52, Foo, Bar, 49, Foo, 46, FooBar, 44, Foo, Bar, Foo, 38, Foo, Bar, 34, Foo, 32, FooBar, 28, Foo, 26, Bar, Foo, 22, Foo, Bar, Foo, 16, FooBar, 14, Foo, Bar, Foo, 8, Foo, 4, 1
 ```
 
+## Result Task 1
+<img width="534" height="76" alt="Screenshot 2026-11-28 at 12 22 40" src="https://github.com/user-attachments/assets/1e8cd3a6-1410-4271-9fe4-114284eeb840" />
+
 ---
 
 ## Task 2: Jakarta 5-Day Weather Forecast
@@ -97,6 +100,9 @@ Wed, 28 Apr 2021: 22.07°C
 ```
 
 > Note: The free `/data/2.5/forecast` endpoint returns 40 intervals (120 hours = 5 days). Depending on the local time when queried, those 120 hours span 5 or 6 calendar dates.
+
+## Result Task 2
+<img width="185" height="101" alt="Screenshot 2026-11-28 at 12 23 02" src="https://github.com/user-attachments/assets/81232dfb-d0bd-4587-9fa0-f38b81016ced" />
 
 ---
 
